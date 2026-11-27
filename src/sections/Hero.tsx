@@ -314,7 +314,7 @@ export default function Hero() {
                 {wedding.brideFull}
               </strong>{" "}
               <span className="text-xs font-normal text-[#7a6d60]">
-                ({wedding.brideDegree})
+                {wedding.brideDegree}
               </span>
             </p>
           </motion.div>

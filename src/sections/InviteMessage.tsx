@@ -53,10 +53,6 @@ export default function InviteMessage() {
           <p className="font-display text-xs md:text-sm text-[#6e6256]">
             {wedding.blessings}
           </p>
-
-          <p className="mt-1 font-display text-base font-semibold tracking-widest text-[#9e2a2b]">
-            {wedding.salawat}
-          </p>
         </div>
 
         {/* Host Parents */}
@@ -94,7 +90,7 @@ export default function InviteMessage() {
             {wedding.brideFull}
           </p>
           <p className="mt-1 text-xs uppercase tracking-widest text-[#7a6d60]">
-            ({wedding.brideDegree})
+            {wedding.brideDegree}
           </p>
 
           <p className="mt-5 font-display text-sm tracking-[0.3em] uppercase text-[#9e2a2b]">

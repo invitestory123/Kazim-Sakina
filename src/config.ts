@@ -6,7 +6,7 @@ export const wedding = {
   bride: "Sakina",
   groom: "Kazim",
   brideFull: "Bibi Sakina Brazendeh Maqdam",
-  brideDegree: "B.A. (Psychology)",
+  brideDegree: "B.A ( Psychology )",
   groomFull: "Kazim Hussain Elchi",
   groomDegree: "MBA, M.Tech",
 
@@ -14,7 +14,6 @@ export const wedding = {
   bismillah: "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
   bismillahTranslation: "In the name of Allah, the most Beneficent & the most Merciful",
   guardianship: "Under the guardianship of : Imam-e-Zamana (A.T.F.S)",
-  salawat: "Ya Fatima (S.A)",
   blessings: "With the blessings of : Late Mr. Haji Mohammed Ali Elchi & Mrs. & Mr. Ali Akber Brazendeh Maqdam",
 
   // Parents
@@ -46,7 +45,6 @@ export const wedding = {
     subheading: "In the name of Allah the most Beneficent & the most Merciful",
     guardianship: "Under the guardianship of : Imam-e-Zamana (A.T.F.S)",
     blessings: "With the blessings of : Late Mr. Haji Mohammed Ali Elchi & Mrs. & Mr. Ali Akber Brazendeh Maqdam",
-    yaFatima: "Ya Fatima (S.A)",
     invitation:
       "Solicit your gracious presence on the auspicious occasion of the Wedding Reception of their children",
   },
