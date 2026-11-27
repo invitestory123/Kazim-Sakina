@@ -67,8 +67,8 @@ export const wedding = {
 
   // Evening program
   program: [
-    { name: "Arrival of Guests & Welcome", time: "8:00 PM" },
-    { name: "Grand Reception of Bride & Groom", time: "8:45 PM" },
+    { name: "Arrival of Guests & Welcome", time: "7:30 PM" },
+    { name: "Grand Reception of Bride & Groom", time: "8:15 PM" },
     { name: "Sumptuous Royal Dinner", time: "9:00 PM" },
     { name: "Dua, Blessings & Photo Memories", time: "10:00 PM" },
   ],
